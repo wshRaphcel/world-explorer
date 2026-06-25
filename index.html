@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>World Explorer - Raphael</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="app-header">
+    <h1 id="title">World Explorer 🌍</h1>
+
+    <!-- Sélecteur de langue -->
+    <select id="lang-switcher">
+      <option value="fr">Français</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="pt">Português</option>
+      <option value="zh">中文</option>
+    </select>
+  </header>
+
+  <main class="app-main">
+
+    <!-- SECTION GLOBE 3D -->
+    <section class="globe-section">
+      <div id="globe-container"></div>
+    </section>
+
+    <!-- SECTION DÉTAILS PAYS -->
+    <section class="details-section">
+      <h2 id="country-name">Choisis un pays</h2>
+
+      <div id="badge-visited" class="badge hidden">Déjà visité</div>
+
+      <img id="country-flag-img" src="" alt="Drapeau" class="flag-img">
+
+      <div class="details-grid">
+        <div>
+          <h3 id="label-capital">Capitale</h3>
+          <p id="country-capital">—</p>
+        </div>
+        <div>
+          <h3 id="label-currency">Monnaie</h3>
+          <p id="country-currency">—</p>
+        </div>
+      </div>
+
+      <div class="details-block">
+        <h3 id="label-funfact">Fun fact</h3>
+        <p id="country-funfact">—</p>
+      </div>
+
+      <div class="details-block">
+        <h3 id="label-history">Histoire</h3>
+        <p id="country-history">—</p>
+      </div>
+
+      <div class="details-block">
+        <h3 id="label-music">Musique</h3>
+        <button id="play-music-btn" disabled>▶️ Jouer</button>
+        <audio id="country-audio"></audio>
+      </div>
+
+      <button id="toggle-visited-btn" class="visited-btn" disabled>
+        Marquer comme visité
+      </button>
+    </section>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="data/countries.js"></script>
+  <script src="main.js"></script>
+  <script type="module" src="globe/globe.js"></script>
+
+</body>
+</html>
